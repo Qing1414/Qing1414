@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-😄 I love bfdi 😄
+😄 I love myself 😄
 
 😸
 <!--
